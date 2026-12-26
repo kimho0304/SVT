@@ -1,0 +1,21 @@
+[project]
+name = "svt"
+version = "0.1.0"
+description = "You can transform the video you choose into serial data to play it on LCD display."
+readme = "README.md"
+authors = [
+    { name = "hkk", email = "mfkimho0304@naver.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6",
+    "opencv-python>=5.1.0.95",
+    "pyserial>=3.5",
+]
+
+[project.scripts]
+svt = "svt:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0","opencv-python","numpy","pyserial"]
+build-backend = "uv_build"
